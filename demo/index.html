@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Book your demo with Jared</title>
+<meta property="og:title" content="Book your demo with Jared">
+<meta property="og:description" content="A quick look at your new gallery website, then pick a time.">
+<!-- Short link for Jared's self-booking page: mygalleryplan.github.io/demo/?l=<Lead ID> forwards to the
+     Apps Script page with ?lead=<Lead ID>; ?r=<code> (reschedule, from the invite) is passed on as is.
+     Source of truth: ASF Workspace/Demo Booking/short-link/. -->
+<script>
+(function () {
+  var WEB = 'https://script.google.com/macros/s/AKfycbzhdrLz8rFmGxGoe4i0QiOm4zrDOcr8uFC7eeBYIx4twp4C3C9F6Xbu8XGe0AwrIUKq/exec';
+  var q = location.search;
+  var r = /[?&]r=([A-Za-z0-9]{20,40})(?:&|$)/.exec(q);
+  var m = /[?&]l(?:ead)?=(00Q[A-Za-z0-9]{12}(?:[A-Za-z0-9]{3})?)(?:&|$)/.exec(q);
+  location.replace(r ? WEB + '?r=' + r[1] : m ? WEB + '?lead=' + m[1] : WEB);
+})();
+</script>
+<style>body{font:17px/1.5 -apple-system,system-ui,sans-serif;margin:40px 24px;color:#333}a{color:#1a5fb4}</style>
+</head>
+<body>
+<p>Opening your booking page…</p>
+<p><a id="go" href="https://script.google.com/macros/s/AKfycbzhdrLz8rFmGxGoe4i0QiOm4zrDOcr8uFC7eeBYIx4twp4C3C9F6Xbu8XGe0AwrIUKq/exec">Tap here if it doesn't open</a></p>
+</body>
+</html>
